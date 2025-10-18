@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vedantu Clone | Full Homepage</title>
+  <style>
+    :root {
+      --primary: #040303;
+      --secondary: #ffb300;
+      --accent: #46697c;
+      --bg: #ffffff;
+      --text: #212121;
+      --muted: #757575;
+      --card-bg: #ffffff;
+      --shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+    body { background: var(--bg); color: var(--text); }
+    header { background: var(--primary); color: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; }
+    header img { height: 45px; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav a { color: white; text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+
+    section { padding: 60px 10%; }
+    h2 { text-align: center; color: var(--primary); font-size: 2rem; margin-bottom: 30px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: var(--card-bg); border-radius: 12px; padding: 20px; box-shadow: var(--shadow); text-align: center; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width: 100%; border-radius: 12px; margin-bottom: 15px; }
+    .card h3 { color: var(--primary); margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: 0.9rem; margin-bottom: 15px; }
+    .card button { background: var(--primary); color: white; border: none; padding: 8px 16px; border-radius: 8px; cursor: pointer; }
+    .card button:hover { background: var(--secondary); }
+
+    footer { text-align: center; padding: 25px; background: var(--primary); color: white; margin-top: 50px; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://www.vedantu.com/cdn/images/new-header/img/vedantu-logo.svg" alt="Vedantu Logo">
+    <nav>
+      <ul>
+        <li><a href="#courses">Popular Courses</a></li>
+        <li><a href="#kids">Courses for Kids</a></li>
+        <li><a href="#tutoring">One-to-One Tutoring</a></li>
+        <li><a href="#demo">Book Demo</a></li>
+        <li><a href="#new">What's New</a></li>
+        <li><a href="#offerings">Explore All Offerings</a></li>
+        <li><a href="#material">Study Material</a></li>
+        <li><a href="#products">Best Selling Products</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Floating Scholarship Banner -->
+<div id="floating-banner" style="
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #e67d2d;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 1000;
+  transition: transform 0.3s;
+">
+  🎓 100% Scholarship for AIR School Students!
+</div>
+
+<!-- Optional: Add hover effect -->
+<style>
+  #floating-banner:hover {
+    transform: scale(1.05);
+  }
+</style>
+
+  <!-- What's 🔥 New on Vedantu Section -->
+<section id="new">
+  <h2>What’s 🔥 New on Vedantu</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/new-updates.webp" alt="New Courses">
+      <h3>New Live Courses</h3>
+      <p>Interactive live courses added for upcoming sessions.</p>
+      <button>See Updates</button>
+    </div>
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/new-app.webp" alt="New App Features">
+      <h3>Updated Vedantu App</h3>
+      <p>Learn anywhere with the latest mobile app updates.</p>
+      <button>Download</button>
+    </div>
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/new-webinar.webp" alt="Webinars">
+      <h3>Webinars & Workshops</h3>
+      <p>Attend free webinars and workshops by top educators.</p>
+      <button>Join Now</button>
+    </div>
+  </div>
+</section>
+
+  <!-- <header>
+  <a href="#">
+    <img src="https://static.vedantu.com/web/images/logo-light.svg" alt="Vedantu Logo">
+  </a>
+  <nav>
+    <ul>
+      <li><a href="#courses">Popular Courses</a></li>
+      <li><a href="#kids">Courses for Kids</a></li>
+      <li><a href="#tutoring">One-to-One Tutoring</a></li>
+      <li><a href="#demo">Book Demo</a></li>
+      <li><a href="#new">What's New</a></li>
+      <li><a href="#offerings">Explore All Offerings</a></li>
+      <li><a href="#material">Study Material</a></li>
+      <li><a href="#products">Best Selling Products</a></li>
+    </ul>
+  </nav>
+</header> -->
+
+
+  <!-- Popular Courses -->
+  <section id="courses">
+    <h2>Popular Courses</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://cdn.vedantu.com/images/home-page/course1.webp" alt="JEE Course">
+        <h3>JEE Main + Advanced</h3>
+        <p>Live interactive classes for engineering aspirants.</p>
+        <button>Explore</button>
+      </div>
+      <div class="card">
+        <img src="https://cdn.vedantu.com/images/home-page/course2.webp" alt="NEET Course">
+        <h3>NEET Preparation</h3>
+        <p>Top biology experts guide you to crack NEET.</p>
+        <button>Explore</button>
+      </div>
+      <div class="card">
+        <img src="https://cdn.vedantu.com/images/home-page/course3.webp" alt="CBSE Course">
+        <h3>CBSE Class 10</h3>
+        <p>Complete syllabus with live classes and practice sheets.</p>
+        <button>Explore</button>
+      </div>
+    </div>
+  </section>
+  <!-- Book Your Free Demo Session Section -->
+<section id="demo">
+  <h2>Book Your Free Demo Session</h2>
+  <div class="card" style="max-width: 500px; margin: 0 auto; text-align: center;">
+    <p>Experience Vedantu’s interactive live classes and personalized learning for free. Book your demo session now!</p>
+    <button>Book Demo</button>
+  </div>
+</section>
+<!-- Explore Courses (Class 3 - 13) Section -->
+<section id="all-courses">
+  <h2>Explore Courses (Class 3 - 13)</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Class 3 - 5</h3>
+      <p>Interactive live classes covering all subjects for young learners.</p>
+      <button>Explore</button>
+    </div>
+    <div class="card">
+      <h3>Class 6 - 8</h3>
+      <p>Engaging lessons to strengthen foundational knowledge.</p>
+      <button>Explore</button>
+    </div>
+    <div class="card">
+      <h3>Class 9 - 10</h3>
+      <p>Focused preparation for board exams with live doubt-solving sessions.</p>
+      <button>Explore</button>
+    </div>
+    <div class="card">
+      <h3>Class 11 - 13</h3>
+      <p>Advanced courses for JEE, NEET, and other competitive exams.</p>
+      <button>Explore</button>
+    </div>
+  </div>
+</section>
+
+  <!-- Explore All Our Offerings Section -->
+<section id="offerings">
+  <h2>Explore All Our Offerings</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/test-series.webp" alt="Test Series">
+      <h3>Test Series</h3>
+      <p>Boost your preparation with topic-wise mock tests.</p>
+      <button>Explore</button>
+    </div>
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/doubt-solving.webp" alt="Doubt Solving">
+      <h3>Doubt Solving</h3>
+      <p>Get doubts clarified instantly by expert teachers.</p>
+      <button>Start Now</button>
+    </div>
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/learning-resources.webp" alt="Learning Resources">
+      <h3>Learning Resources</h3>
+      <p>Access worksheets, notes, and study materials for all subjects.</p>
+      <button>Explore</button>
+    </div>
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/live-classes.webp" alt="Live Classes">
+      <h3>Live Classes</h3>
+      <p>Interactive live classes for personalized learning.</p>
+      <button>Join Now</button>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Courses for Kids -->
+  <section id="kids">
+    <h2>Courses for Kids</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://cdn.vedantu.com/images/kids-learning.webp" alt="Coding for Kids">
+        <h3>Coding for Kids</h3>
+        <p>Fun and interactive coding sessions for kids.</p>
+        <button>Enroll Now</button>
+      </div>
+      <div class="card">
+        <img src="https://cdn.vedantu.com/images/math-kids.webp" alt="Maths for Kids">
+        <h3>Maths Made Fun</h3>
+        <p>Learn maths with engaging live classes.</p>
+        <button>Join Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- One-to-One Tutoring -->
+  <section id="tutoring">
+    <h2>One-to-One Tutoring</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://cdn.vedantu.com/images/one-to-one.webp" alt="One-to-One">
+        <h3>Personal Learning</h3>
+        <p>Get dedicated mentor support for focused learning.</p>
+        <button>Book a Demo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Book Demo -->
+  <section id="demo">
+    <h2>Book Your Free Demo Session</h2>
+    <div class="card">
+      <p>Try our live classes and learning experience for free.</p>
+      <button>Book Demo</button>
+    </div>
+  </section>
+
+  <!-- What's New -->
+  <section id="new">
+    <h2>What's New on Vedantu</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://cdn.vedantu.com/images/new-updates.webp" alt="New Courses">
+        <h3>New Live Courses</h3>
+        <p>Fresh interactive courses available for 2025 sessions.</p>
+        <button>See Updates</button>
+      </div>
+      <div class="card">
+        <img src="https://cdn.vedantu.com/images/new-app.webp" alt="App Update">
+        <h3>Vedantu App</h3>
+        <p>Learn on the go with our updated mobile app.</p>
+        <button>Download</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explore All Offerings -->
+  <section id="offerings">
+    <h2>Explore All Our Offerings</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Test Series</h3>
+        <p>Mock tests and practice papers for all subjects.</p>
+        <button>Explore</button>
+      </div>
+      <div class="card">
+        <h3>Doubt Solving</h3>
+        <p>Get doubts solved instantly by expert teachers.</p>
+        <button>Start Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Study Material -->
+  <section id="material">
+    <h2>Study Material</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Notes & PDFs</h3>
+        <p>Download free notes and solutions for all topics.</p>
+        <button>Download</button>
+      </div>
+      <div class="card">
+        <h3>Sample Papers</h3>
+        <p>Practice with past year and sample question papers.</p>
+        <button>Get Papers</button>
+      </div>
+    </div>
+  </section>
+  <!-- Inspirational Quote Section -->
+<section id="inspire" style="background: var(--accent); color: rgb(0, 0, 0); text-align: center; padding: 50px 10%; font-style: italic;">
+  <h2 style="font-size: 2rem;">"All teachers teach. Greatest teachers inspire."</h2>
+  <p style="margin-top: 15px; font-size: 1rem;">Discover how Vedantu’s expert educators ignite curiosity and learning.</p>
+</section>
+<!-- Motivational Tagline Section -->
+<section id="results" style="background: var(--secondary); color: rgb(0, 0, 0); text-align: center; padding: 50px 10%; font-style: italic;">
+  <h2 style="font-size: 2rem;">"Inspired Students. Inspired Results."</h2>
+  <p style="margin-top: 15px; font-size: 1rem;">Join Vedantu to experience learning that transforms potential into achievement.</p>
+</section>
+
+<!-- Best Selling Products Section -->
+<section id="products">
+  <h2>Best Selling Products</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/product1.webp" alt="NEET Crash Course">
+      <h3>NEET Crash Course</h3>
+      <p>Fast-track your NEET preparation with expert-led sessions.</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/product2.webp" alt="JEE Advanced Test Pack">
+      <h3>JEE Advanced Test Pack</h3>
+      <p>Exclusive mock tests for JEE aspirants to boost your scores.</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="card">
+      <img src="https://cdn.vedantu.com/images/product3.webp" alt="CBSE Sample Papers">
+      <h3>CBSE Sample Papers</h3>
+      <p>Practice with top-quality sample papers for better exam preparation.</p>
+      <button>Get Now</button>
+    </div>
+  </div>
+</section>
+
+
+
+
+  <!-- Best Selling Products -->
+  <section id="products">
+    <h2>Best Selling Products</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>NEET Crash Course</h3>
+        <p>Fast-track your NEET preparation with expert-led sessions.</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="card">
+        <h3>JEE Advanced Test Pack</h3>
+        <p>Exclusive mock tests for JEE aspirants.</p>
+        <button>Buy Now</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <!-- About Section -->
+<section id="about">
+  <h2>About Vedantu</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://static.vedantu.com/web/images/teacher.svg" alt="About Vedantu">
+      <h3>Who We Are</h3>
+      <p>Vedantu is India’s leading online learning platform, offering live interactive classes, personalized learning, and expert tutors to help students achieve academic excellence.</p>
+      <button>Learn More</button>
+    </div>
+    <div class="card">
+      <img src="https://static.vedantu.com/web/images/online-class.svg" alt="Live Classes">
+      <h3>Our Mission</h3>
+      <p>Our mission is to make quality education accessible to students across India and beyond, helping every learner reach their full potential.</p>
+      <button>Explore Courses</button>
+    </div>
+  </div>
+</section>
+
+    © 2025 Vedantu Clone | Built for educational purposes only
+  </footer>
+</body>
+</html>
